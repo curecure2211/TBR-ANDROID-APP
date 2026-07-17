@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.trb.barranquilla'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.trb.barranquilla'
+        minSdk 21
+        targetSdk 35
+        versionCode 65
+        versionName '1.0.65'
+    }
+}
